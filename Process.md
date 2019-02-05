@@ -15,6 +15,7 @@ Waterfall process is sequential
    Maintenance
 
 Principles is a set of rules
+
 Principles of software engineer
    Make Quality Number 1
    
@@ -27,4 +28,13 @@ Defects is any deviation of the requirements
 
 Defect is deviation from what's required for that phase. Defects can be introduced at any stage in the development process
 Ambiguous is a concept not clear.
+
+
+
+Artifacts:
+Verification:
+Validation:
+Developer Team: Programmer, Tester, 
+
+
 
